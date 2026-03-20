@@ -84,25 +84,6 @@ a {
   align-items: center;
   gap: 14px;
 }
-.promo {
-  background: url('');
-  background-size: cover;
-  background-position: center;
-  border-radius: 20px;
-  padding: 25px;
-  color: white;
-  margin-bottom: 20px;
-}
-.promo {
-  position: relative;
-  background: url();
-  background-size: cover;
-  background-position: center;
-  border-radius: 20px;
-  padding: 25px;
-  color: white;
-  overflow: hidden;
-}
 
 .promo::before {
   content: "";
